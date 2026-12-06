@@ -140,7 +140,7 @@
 
                 <HyperlinkButton
                     x:Name="GithubRepoLink"
-                    NavigateUri="https://github.com/cfels"
+                    NavigateUri="https://github.com/cfels/FLPresence"
                     Padding="8"
                     Background="Transparent"
                     BorderThickness="0">
@@ -156,7 +156,7 @@
 
                 <HyperlinkButton
                     x:Name="CodebergRepoLink"
-                    NavigateUri="https://codeberg.org/cfels"
+                    NavigateUri="https://codeberg.org/wav/FLPresence"
                     Padding="8"
                     Background="Transparent"
                     BorderThickness="0">

@@ -258,15 +258,6 @@ namespace FLPresence
             return null;
         }
 
-        private async void GithubRepoLink_Click(
-            object sender,
-            RoutedEventArgs e)
-        {
-            await Windows.System.Launcher.LaunchUriAsync(
-                new Uri("https://github.com/cfels")
-            );
-        }
-
         private async void matchLogo_toggled(object sender, RoutedEventArgs e)
         {
             if (_loadingSettings)
